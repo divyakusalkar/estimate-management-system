@@ -1,0 +1,35 @@
+# Frontend Dependencies
+node_modules/
+dist/
+build/
+
+# Vite
+.vite/
+*.local
+
+# Editor Cache
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Lock files (optional - include in version control)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml

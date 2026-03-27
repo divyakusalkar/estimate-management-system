@@ -1,0 +1,54 @@
+# Backend build output
+backend/target/
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Python virtual environment
+.venv/
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log# Root .gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+*.pem
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Build artifacts (if any in root)
+dist/
+build/
+out/
+
+# Dependencies (if installed in root)
+node_modules/
